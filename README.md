@@ -91,3 +91,7 @@ Review the recorded submodule commit before pushing the parent-repository change
 ```powershell
 git diff --submodule=log HEAD~1
 ```
+
+## License
+
+This repository is licensed under the [Sustainable Use License v1.0](LICENSE) (`SUL-1.0`).
