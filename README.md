@@ -95,3 +95,13 @@ git diff --submodule=log HEAD~1
 ## License
 
 This repository is licensed under the [Sustainable Use License v1.0](LICENSE) (`SUL-1.0`).
+
+## ARR Data Hub 2026 workbook
+
+`workbooks/format_IFD_datahub_2026.xlsx` contains raw IFD and Data Hub inputs,
+formatted IFD, climate-change factors, extraction workings and adjusted IFD
+worksheets. Keep it tracked through Git LFS alongside the other workbooks.
+
+Delivery checks on 2026-12-01 confirmed OOXML ZIP integrity, six worksheets,
+no external workbook links and no embedded VBA project. Excel recalculation
+and engineering/formula acceptance have not been performed for this delivery.
