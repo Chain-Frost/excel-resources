@@ -102,6 +102,8 @@ This repository is licensed under the [Sustainable Use License v1.0](LICENSE) (`
 formatted IFD, climate-change factors, extraction workings and adjusted IFD
 worksheets. Keep it tracked through Git LFS alongside the other workbooks.
 
-Delivery checks on 2026-12-01 confirmed OOXML ZIP integrity, six worksheets,
-no external workbook links and no embedded VBA project. Excel recalculation
-and engineering/formula acceptance have not been performed for this delivery.
+Native Windows Excel 16.0 build 20326 recalculated all six worksheets. The
+included Subiaco inputs matched an independent raw-depth × duration-factor
+comparison for all 540 cells per mode in SSP3-7.0 (2030), SSP2-4.5 (2050) and
+No adjustment. In No adjustment mode, `CCF!B8` uses the ten factor headers to
+size its unity-factor array, so it works without a selected Data Hub row.
