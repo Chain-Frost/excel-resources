@@ -95,3 +95,15 @@ git diff --submodule=log HEAD~1
 ## License
 
 This repository is licensed under the [Sustainable Use License v1.0](LICENSE) (`SUL-1.0`).
+
+## ARR Data Hub 2026 workbook
+
+`workbooks/format_IFD_datahub_2026.xlsx` contains raw IFD and Data Hub inputs,
+formatted IFD, climate-change factors, extraction workings and adjusted IFD
+worksheets. Keep it tracked through Git LFS alongside the other workbooks.
+
+Native Windows Excel 16.0 build 20326 recalculated all six worksheets. The
+included Subiaco inputs matched an independent raw-depth × duration-factor
+comparison for all 540 cells per mode in SSP3-7.0 (2030), SSP2-4.5 (2050) and
+No adjustment. In No adjustment mode, `CCF!B8` uses the ten factor headers to
+size its unity-factor array, so it works without a selected Data Hub row.
